@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GrabCat.API/GrabCat.API.csproj" />
+  <Project Path="GrabCat.Application/GrabCat.Application.csproj" />
+  <Project Path="GrabCat.Domain/GrabCat.Domain.csproj" />
+  <Project Path="GrabCat.Infrastructure/GrabCat.Infrastructure.csproj" />
+  <Project Path="GrabCat.Shared/GrabCat.Shared.csproj" />
+</Solution>
