@@ -1,6 +1,13 @@
-<main class="main">
-  <app-navbar></app-navbar>
-  <app-home></app-home>
-  <app-footer></app-footer>
+<!-- src/app/app.html -->
+
+<main class="grabcat-app flex min-h-dvh flex-col bg-slate-50 text-slate-900">
+  @if (showShell()) {
+    <app-navbar />
+  }
+  <section class="flex-1" [class.pt-16]="showShell()">
+    <router-outlet />
+  </section>
+  @if (showShell()) {
+    <app-footer />
+  }
 </main>
-<router-outlet />
