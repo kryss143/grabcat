@@ -1,9 +1,9 @@
-<div class="navbar fixed top-0 z-[110] bg-base-100 shadow-sm">
+<div class="navbar fixed top-0 z-110 bg-base-100 shadow-sm">
   <div class="navbar-start">
     <div class="dropdown">
       <button
         type="button"
-        class="btn btn-ghost lg:hidden"
+        class="btn btn-ghost lg:hidden text-base-content"
         aria-label="Open navigation"
         [attr.aria-expanded]="mobileMenuOpen()"
         (click)="toggleMobileMenu()"
@@ -24,7 +24,7 @@
         </svg>
       </button>
       <ul
-        class="menu absolute left-0 top-full mt-3 w-52 space-y-2 rounded-box bg-base-100 p-2 text-lg shadow lg:hidden"
+        class="menu absolute left-0 top-full mt-3 w-52 space-y-2 rounded-box bg-base-100 p-2 text-lg shadow lg:hidden text-base-content"
         [class.hidden]="!mobileMenuOpen()"
       >
         <li *ngFor="let link of links">
@@ -35,7 +35,7 @@
 
     <button
       type="button"
-      class="btn btn-ghost h-12 px-2"
+      class="btn btn-ghost h-12 px-2 text-base-content"
       aria-label="GrabCat home"
       (click)="navigate('/')"
     >
@@ -44,7 +44,7 @@
   </div>
 
   <div class="navbar-center hidden lg:flex">
-    <ul class="menu menu-horizontal space-x-5 px-1 text-xl">
+    <ul class="menu menu-horizontal space-x-5 px-1 text-xl text-base-content">
       <li *ngFor="let link of links">
         <button type="button" (click)="navigate(link.path)">{{ link.label }}</button>
       </li>
@@ -52,7 +52,7 @@
   </div>
 
   <div class="navbar-end">
-    <label class="swap swap-rotate space-x-3" aria-label="Toggle theme">
+    <label class="swap swap-rotate space-x-3" aria-label="Toggle theme text-base-content">
       <input
         type="checkbox"
         class="theme-controller"
@@ -91,7 +91,7 @@
         [attr.aria-expanded]="userMenuOpen()"
         (click)="toggleUserMenu()"
       >
-        <span class="hidden max-w-36 truncate text-sm font-semibold md:inline">
+        <span class="hidden max-w-36 truncate text-sm text-base-content font-semibold md:inline">
           {{ auth.currentUser()?.name ?? 'Guest' }}
         </span>
         <div class="avatar">
@@ -107,7 +107,7 @@
         </div>
       </button>
       <ul
-        class="menu absolute right-0 top-full mt-3 w-52 rounded-box bg-base-100 p-2 text-xl shadow"
+        class="menu absolute right-0 top-full mt-3 w-52 rounded-box bg-base-100 p-2 text-xl shadow text-base-content"
         [class.hidden]="!userMenuOpen()"
       >
         <li><button type="button" (click)="navigate('/profile')">Profile</button></li>

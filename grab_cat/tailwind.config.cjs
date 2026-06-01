@@ -56,14 +56,14 @@ module.exports = {
       },
 
       spacing: {
-        '18': '4.5rem',
-        '22': '5.5rem',
-        '26': '6.5rem',
-        '30': '7.5rem',
-        '88': '22rem',
-        '92': '23rem',
-        '96': '24rem',
-        '128': '32rem',
+        18: '4.5rem',
+        22: '5.5rem',
+        26: '6.5rem',
+        30: '7.5rem',
+        88: '22rem',
+        92: '23rem',
+        96: '24rem',
+        128: '32rem',
       },
 
       boxShadow: {
@@ -147,7 +147,7 @@ module.exports = {
   daisyui: {
     themes: [
       {
-        grabcat: {
+        grab_cat: {
           // DaisyUI v5 semantic tokens mapped to GrabCat brand
           primary: '#f97316', // orange-500 — cat orange
           'primary-content': '#ffffff',
@@ -181,7 +181,7 @@ module.exports = {
         },
       },
       {
-        'grabcat-dark': {
+        'grab_cat-dark': {
           primary: '#fb923c', // orange-400 — brighter for dark bg
           'primary-content': '#0f172a',
           secondary: '#94a3b8', // slate-400
@@ -214,7 +214,7 @@ module.exports = {
         },
       },
     ],
-    darkTheme: 'grabcat-dark',
+    darkTheme: 'grab_cat-dark',
     base: true,
     styled: true,
     utils: true,
