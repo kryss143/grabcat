@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GrabCat.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba3e85c75ebe3d81a24de81e3396a8ec7a8cc902")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00fb31134bdeb278762f1e77b85ba1448eecfb44")]
 [assembly: System.Reflection.AssemblyProductAttribute("GrabCat.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GrabCat.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
